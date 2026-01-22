@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Student Dashboard</title>
+</head>
+<body>
+
+<h2>Welcome, <span th:text="${student.name}"></span></h2>
+
+<p><b>Roll No:</b> <span th:text="${student.rollNo}"></span></p>
+<p><b>Branch:</b> <span th:text="${student.branch}"></span></p>
+<p><b>Email:</b> <span th:text="${student.email}"></span></p>
+
+<p>Maths: <span th:text="${student.maths}"></span></p>
+<p>Physics: <span th:text="${student.physics}"></span></p>
+<p>Chemistry: <span th:text="${student.chemistry}"></span></p>
+
+<p><b>Average: <span th:text="${avg}"></span></b></p>
+
+<a href="/logout">Logout</a>
+
+</body>
+</html>

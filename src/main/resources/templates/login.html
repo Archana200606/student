@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Student Login</title>
+</head>
+<body>
+
+<h2>Student Login</h2>
+
+<p style="color:red" th:text="${error}"></p>
+
+<form th:action="@{/login}" method="post">
+
+    Email: <input type="email" name="email" /><br><br>
+    Password: <input type="password" name="password" /><br><br>
+
+    <button type="submit">Login</button>
+
+</form>
+
+<a href="/register">New Student? Register</a>
+
+</body>
+</html>

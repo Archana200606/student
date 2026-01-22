@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Student Registration</title>
+</head>
+<body>
+
+<h2>Student Registration</h2>
+
+<form th:action="@{/register}" th:object="${student}" method="post">
+
+    Name: <input type="text" th:field="*{name}" /><br><br>
+    Roll No: <input type="text" th:field="*{rollNo}" /><br><br>
+    Branch: <input type="text" th:field="*{branch}" /><br><br>
+    Email: <input type="email" th:field="*{email}" /><br><br>
+    Password: <input type="password" th:field="*{password}" /><br><br>
+	Maths:<input type="number" name="maths" placeholder="Maths Marks"><br><br>
+	Physics:<input type="number" name="physics" placeholder="Physics Marks"><br><br>
+	Chemistry:<input type="number" name="chemistry" placeholder="Chemistry Marks"><br><br>
+
+    <button type="submit">Register</button>
+
+</form>
+
+<a href="/">Already registered? Login</a>
+
+</body>
+</html>
